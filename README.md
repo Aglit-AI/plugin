@@ -2,6 +2,16 @@
 
 Connect to your supported computers through Aglit, then discover and register their phones, simulators, and other device control interfaces when the installed runtime supports them.
 
+## Try Aglit on your computer
+
+This plugin gives Claude Code and Codex instructions for connecting to devices. Install Aglit separately on the computer you want to use.
+
+1. [Install Aglit on an Apple silicon Mac or Windows x64 PC](https://aglit.ai/docs/?utm_source=github&utm_medium=referral&utm_campaign=plugin_quickstart#initialize-a-device). Follow the prompts on that computer. You can try it locally without an Aglit account.
+2. Run `aglit status --json` to check setup. If you stopped partway through, run `aglit init` to resume.
+3. For a simple test, open a blank document. Ask your assistant to type “Hello from Aglit” and stop before saving. Check that the text appears in the right window.
+
+**Want to check on a task from your phone?** [Get the iPhone, iPad or Android app and connect to your computer](https://aglit.ai/docs/?utm_source=github&utm_medium=referral&utm_campaign=mobile_setup#mobile-app-control). Sign in with the same account on both devices, enable Anywhere Access on the computer and keep it online. Open a chat on that computer from your phone and tap **Open desktop**.
+
 Start with the [connection guide](skills/aglit-connect-devices/references/connection-guide.md) for computer enrollment. Use the [device integration guide](skills/aglit-connect-devices/references/device-integration.md) for physical iPhone/Android devices, simulator keyboard setup, and registering a vendor app or localhost interface such as a printer controller. The [agent skill](skills/aglit-connect-devices/SKILL.md) routes Claude Code or Codex to the relevant procedure.
 
 ## Computer and browser readiness (0.4.8)
